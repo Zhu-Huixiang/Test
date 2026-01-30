@@ -1,0 +1,15 @@
+# 项目: badminton_predict_1_24
+# 创建时间: 2026-01-24
+# 不上传数据
+data/
+
+# 不上传测试输出
+src/inference/test_outputs/
+
+# 个人/临时文件（建议也忽略）
+*.docx
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
